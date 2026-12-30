@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 540" width="1100" height="540" font-family="Inter, Segoe UI, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#eff6ff"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#1e3a8a"/>
+    </marker>
+    <marker id="arrowMuted" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#64748b"/>
+    </marker>
+  </defs>
+
+  <rect width="1100" height="540" rx="16" fill="url(#bg)" stroke="#cbd5e1" stroke-width="2"/>
+
+  <!-- Header -->
+  <rect x="0" y="0" width="1100" height="68" rx="16" fill="#0f172a"/>
+  <rect x="0" y="48" width="1100" height="20" fill="#0f172a"/>
+  <text x="36" y="34" fill="#ffffff" font-size="22" font-weight="700">CLOUDWISE — System Architecture Diagram</text>
+  <text x="36" y="54" fill="#93c5fd" font-size="12">ABES Engineering College · Fundamental Cloud Computing (25VA302) · Cloud Hackathon 2026 (PS #2)</text>
+
+  <!-- Step 1: User Browser -->
+  <rect x="40" y="150" width="170" height="170" rx="12" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+  <rect x="40" y="150" width="170" height="36" rx="12" fill="#2563eb"/>
+  <rect x="40" y="172" width="170" height="14" fill="#2563eb"/>
+  <text x="125" y="174" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700">User Browser</text>
+  <text x="125" y="212" text-anchor="middle" fill="#0f172a" font-size="12" font-weight="600">React 19 + Next.js UI</text>
+  <text x="125" y="232" text-anchor="middle" fill="#475569" font-size="11">Tailwind CSS · Recharts</text>
+  <text x="125" y="250" text-anchor="middle" fill="#475569" font-size="11">Lucide Icons · jsPDF</text>
+  <text x="125" y="276" text-anchor="middle" fill="#1e40af" font-size="10">Client validation +</text>
+  <text x="125" y="292" text-anchor="middle" fill="#1e40af" font-size="10">Responsive SaaS Layout</text>
+
+  <!-- Arrow 1 -> 2 -->
+  <line x1="212" y1="235" x2="262" y2="235" stroke="#1e3a8a" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="237" y="224" text-anchor="middle" fill="#1e3a8a" font-size="10" font-weight="600">HTTPS</text>
+
+  <!-- Vercel Container -->
+  <rect x="266" y="100" width="540" height="290" rx="14" fill="#ffffff" stroke="#1e3a8a" stroke-width="2" stroke-dasharray="6,4"/>
+  <text x="286" y="124" fill="#1e3a8a" font-size="12" font-weight="700">VERCEL HOBBY (Free Tier · Stateless Serverless Deployment)</text>
+
+  <!-- Step 2: REST API Layer -->
+  <rect x="292" y="150" width="195" height="170" rx="12" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.8"/>
+  <rect x="292" y="150" width="195" height="34" rx="12" fill="#1e3a8a"/>
+  <rect x="292" y="170" width="195" height="14" fill="#1e3a8a"/>
+  <text x="389" y="172" text-anchor="middle" fill="#ffffff" font-size="12.5" font-weight="700">Next.js Route Handlers</text>
+  <text x="308" y="206" fill="#0f172a" font-size="10.5" font-family="Consolas, monospace">POST /api/estimate</text>
+  <text x="308" y="226" fill="#0f172a" font-size="10.5" font-family="Consolas, monospace">GET  /api/scenarios</text>
+  <text x="308" y="246" fill="#0f172a" font-size="10.5" font-family="Consolas, monospace">POST /api/scenarios</text>
+  <text x="308" y="266" fill="#0f172a" font-size="10.5" font-family="Consolas, monospace">GET/DEL /api/scenarios/:id</text>
+  <text x="308" y="286" fill="#0f172a" font-size="10.5" font-family="Consolas, monospace">GET  /api/scenarios/compare</text>
+  <text x="308" y="306" fill="#047857" font-size="10.5" font-weight="700" font-family="Consolas, monospace">GET  /health &amp; /api/health</text>
+
+  <!-- Arrow 2 -> 3 -->
+  <line x1="489" y1="235" x2="528" y2="235" stroke="#1e3a8a" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- Step 3: Business Logic -->
+  <rect x="532" y="150" width="248" height="170" rx="12" fill="#f0fdf4" stroke="#059669" stroke-width="1.8"/>
+  <rect x="532" y="150" width="248" height="34" rx="12" fill="#059669"/>
+  <rect x="532" y="170" width="248" height="14" fill="#059669"/>
+  <text x="656" y="172" text-anchor="middle" fill="#ffffff" font-size="12.5" font-weight="700">Calculation Engine (Stateless)</text>
+  <text x="548" y="206" fill="#0f172a" font-size="11">• workloadValidator.ts (Strict Checks)</text>
+  <text x="548" y="226" fill="#0f172a" font-size="11">• recommendationService.ts (Rules)</text>
+  <text x="548" y="246" fill="#0f172a" font-size="11">• costService.ts (5 Options + Bonus)</text>
+  <text x="548" y="266" fill="#0f172a" font-size="11">• elasticityService.ts (1h Delay Sim)</text>
+  <text x="548" y="294" fill="#065f46" font-size="10.5" font-weight="700">Single Source of Truth: cloudConfig.ts</text>
+
+  <!-- Bottom note inside Vercel -->
+  <rect x="292" y="338" width="488" height="34" rx="8" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <text x="536" y="359" text-anchor="middle" fill="#334155" font-size="11">Rate Limiter · Security Headers · Zero Filesystem State · Secrets via Env Vars</text>
+
+  <!-- Arrow 3 -> 4 (Mongoose -> MongoDB) -->
+  <line x1="782" y1="235" x2="848" y2="235" stroke="#1e3a8a" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="815" y="224" text-anchor="middle" fill="#1e3a8a" font-size="10" font-weight="600">TLS / Pool</text>
+
+  <!-- Step 4: MongoDB Atlas -->
+  <rect x="852" y="150" width="210" height="170" rx="12" fill="#ffffff" stroke="#15803d" stroke-width="2"/>
+  <rect x="852" y="150" width="210" height="36" rx="12" fill="#15803d"/>
+  <rect x="852" y="172" width="210" height="14" fill="#15803d"/>
+  <text x="957" y="174" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700">MongoDB Atlas M0</text>
+  <text x="957" y="210" text-anchor="middle" fill="#0f172a" font-size="12" font-weight="600">Mongoose ODM (Pool ≤ 10)</text>
+  <text x="957" y="232" text-anchor="middle" fill="#475569" font-size="11">Collection: scenarios</text>
+  <text x="957" y="252" text-anchor="middle" fill="#475569" font-size="11">Indexes: createdAt, appName</text>
+  <text x="957" y="276" text-anchor="middle" fill="#166534" font-size="10.5" font-weight="600">512 MB Free Shared Tier</text>
+  <text x="957" y="294" text-anchor="middle" fill="#475569" font-size="10">Persistent across redeploys</text>
+
+  <!-- Bottom Free-Tier Services Strip -->
+  <rect x="40" y="424" width="1022" height="84" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="64" y="450" fill="#0f172a" font-size="13" font-weight="700">Zero-Cost Infrastructure &amp; CI/CD Flow</text>
+  <rect x="64" y="464" width="210" height="28" rx="6" fill="#f1f5f9"/>
+  <text x="169" y="482" text-anchor="middle" fill="#334155" font-size="11" font-weight="600">GitHub (Public Repo) — ₹0</text>
+  <line x1="276" y1="478" x2="318" y2="478" stroke="#64748b" stroke-width="1.8" marker-end="url(#arrowMuted)"/>
+  <rect x="322" y="464" width="230" height="28" rx="6" fill="#eff6ff"/>
+  <text x="437" y="482" text-anchor="middle" fill="#1e40af" font-size="11" font-weight="600">Vercel Hobby (Auto-Deploy) — ₹0</text>
+  <line x1="554" y1="478" x2="596" y2="478" stroke="#64748b" stroke-width="1.8" marker-end="url(#arrowMuted)"/>
+  <rect x="600" y="464" width="240" height="28" rx="6" fill="#f0fdf4"/>
+  <text x="720" y="482" text-anchor="middle" fill="#166534" font-size="11" font-weight="600">MongoDB Atlas M0 (Cloud DB) — ₹0</text>
+  <rect x="862" y="464" width="176" height="28" rx="6" fill="#fef3c7"/>
+  <text x="950" y="482" text-anchor="middle" fill="#92400e" font-size="11" font-weight="700">Total Monthly: ₹0.00</text>
+</svg>
