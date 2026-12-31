@@ -14,7 +14,7 @@ Short, clear, B.Tech 2nd-year friendly answers for every concept used in CloudWi
    - **Public Cloud:** Shared provider-owned infrastructure, pay-as-you-go, zero upfront hardware. 
    - **Private Cloud:** Dedicated to one organisation (e.g., on campus) for  strict residency and control.
    - **Hybrid Cloud:** Sensitive data stays on campus (Private) while bursty traffic overflows to Public Cloud.
-   - **Community Cloud:** Shared by organisations with common compliance goals (e.g., partner colleges).
+   - **Community Cloud:** Shared by organisations with common compliance goals (e.g., partner colleges) .
 
 3. **Elasticity vs Scalability?**
    - **Scalability** is the *capability* to grow capacity to handle more load.
