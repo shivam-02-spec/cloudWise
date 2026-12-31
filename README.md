@@ -23,7 +23,7 @@
   - **Bonus C:** Downloadable PDF Report (`jsPDF` + `jspdf-autotable`).
 
 ---
- 
+  
 ## 2. System Parameters 
 
 All fixed hackathon parameters live in **one central file**: [`src/config/cloudConfig.ts`](. /src/config/cloudConfig.ts). Nothing is duplicated in calculation services or UI components.
