@@ -19,7 +19,7 @@ Short, clear, B.Tech 2nd-year friendly answers for every concept used in CloudWi
 3. **Elasticity vs Scalability?**  
    - **Scalability** is the *capability* to grow capacity to handle more load.
    - **Elasticity** is *automatically* adding AND removing instances as traffic rises and falls (measured in CloudWise across 24 hours).
-
+ 
 4. **Measured Service & Pay-As-You-Go?**
    - Providers meter exact resource usage — instance-hours, GB-months of storage, GB of outbound transfer — so startups pay only for what they consume rather than buying fixed servers upfront.
 
