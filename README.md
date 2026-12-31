@@ -13,7 +13,7 @@
 - **Workload Input Form (`/workload`)** — Complete validation (client + server), two illustrative 24-hour templates (*College ERP*, *Food Delivery*), fully editable 24-value custom traffic curve, live preview chart.
 - **Deterministic Recommendation Engine (`/recommendations`)** — Rule-based recommendations with full audit trail of triggered rules and alternatives considered.
 - **Five-Option Monthly Cost Calculator (`/cost-analysis`)** — Compares **On-Demand IaaS**, **Reserved IaaS**, **PaaS**, **SaaS**, and **On-Premise** with compute/storage/transfer breakdown, stacked bar chart, VM tier selection matrix, feasibility checks, and cheapest feasible option highlight.
-- **Elasticity Simulator (`/elasticity`)** — Models required vs available instances under 70% target utilisation and 1-hour boot delay, highlights **Target SLA Breach** and **Hard Overload (>100%)** hours, computes over-provisioning waste % and monthly savings.
+- **Elasticity Simulator (`/elasticity`)** — Models required vs available instance s under 70% target utilisation and 1-hour boot delay, highlights **Target SLA Breach** and **Hard Overload (>100%)** hours, computes over-provisioning waste % and monthly savings.
 - **MongoDB Scenario Persistence (`/scenarios`, `/scenario/[id]`)** — Full CRUD persistence via Mongoose on MongoDB Atlas M0 with unique shareable URLs.
 - **Scenario Comparison (`/compare`)** — Side-by-side comparison of any two saved scenarios directly from MongoDB.
 - **How We Decide (`/how-we-decide`)** — Educational documentation of every model, rule, rate card price, formula, and worked example.
