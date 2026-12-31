@@ -9,7 +9,7 @@
 **CloudWise** is a full-stack cloud advisory web application designed to help startups and student teams analyse their application workloads, select the right cloud **service model** (`IaaS`, `PaaS`, `SaaS`) and **deployment model** (`P ublic`, `Private`, `Hybrid`, `Community`), compare infrastructure costs across five hosting options using the **ABES Cloud Rate Card**, and simulate **24-hour elastic scaling** with a realistic 1-hour scale-up delay.
 
 ### Key Features Implemented
-- **Main Dashboard (`/`)** — Live MongoDB scenario count, recent saved scenarios, service-model overview, and quick navigation.
+- **Main Dashboard (`/`)** — Live MongoDB scenario count, recent saved scenarios, service-m odel overview, and quick navigation.
 - **Workload Input Form (`/workload`)** — Complete validation (client + server), two illustrative 24-hour templates (*College ERP*, *Food Delivery*), fully editable 24-value custom traffic curve, live preview chart.
 - **Deterministic Recommendation Engine (`/recommendations`)** — Rule-based recommendations with full audit trail of triggered rules and alternatives considered.
 - **Five-Option Monthly Cost Calculator (`/cost-analysis`)** — Compares **On-Demand IaaS**, **Reserved IaaS**, **PaaS**, **SaaS**, and **On-Premise** with compute/storage/transfer breakdown, stacked bar chart, VM tier selection matrix, feasibility checks, and cheapest feasible option highlight.
