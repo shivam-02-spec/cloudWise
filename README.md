@@ -16,7 +16,7 @@
 - **Elasticity Simulator (`/elasticity`)** — Models required vs available instance s under 70% target utilisation and 1-hour boot delay, highlights **Target SLA Breach** and **Hard Overload (>100%)** hours, computes over-provisioning waste % and monthly savings.
 - **MongoDB Scenario Persistence (`/scenarios`, `/scenario/[id]`)** — Full CRUD persistence via Mongoose on MongoDB Atlas M0 with unique shareable URLs.
 - **Scenario Comparison (`/compare`)** — Side-by-side comparison of any two saved scenarios directly from MongoDB.
-- **How We Decide (`/how-we-decide`)** — Educational documentation of every model, rule, rate card price, formula, and worked example.
+- **How We Decide (`/how-we-decide`)** — Educational documentation of every model, rule, rate card price, formula, and worked  example.
 - **All Three Bonus Features**:
   - **Bonus A:** 36-month Break-Even Analysis (cumulative cash outflow o f On-Premise vs Cloud).
   - **Bonus B:** Mixed Cloud Plan optimiser (Reserved base + On-Demand burst).
