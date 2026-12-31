@@ -23,7 +23,7 @@ Short, clear, B.Tech 2nd-year friendly answers for every concept used in CloudWi
 4. **Measured Service & Pay-As-You-Go?**
    - Providers meter exact resource usage — instance-hours, GB-months of storage, GB of outbound transfer — so startups pay only for what they consume rather than buying fixed servers upfront.
 
----
+--- 
 
 ### Cost Calculations & Scaling Algorithms
 5. **Why is 70% target utilisation used?**
