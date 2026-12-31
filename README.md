@@ -10,7 +10,7 @@
 
 ### Key Features Implemented
 - **Main Dashboard (`/`)** — Live MongoDB scenario count, recent saved scenarios, service-m odel overview, and quick navigation.
-- **Workload Input Form (`/workload`)** — Complete validation (client + server), two illustrative 24-hour templates (*College ERP*, *Food Delivery*), fully editable 24-value custom traffic curve, live preview chart.
+- **Workload Input Form (`/workload`)** — Complete validation (client + server), two illustrative 24-hour templates (*College ERP*, *Food Delivery*), fully editable 24-value custom traffic curve, live preview chart. 
 - **Deterministic Recommendation Engine (`/recommendations`)** — Rule-based recommendations with full audit trail of triggered rules and alternatives considered.
 - **Five-Option Monthly Cost Calculator (`/cost-analysis`)** — Compares **On-Demand IaaS**, **Reserved IaaS**, **PaaS**, **SaaS**, and **On-Premise** with compute/storage/transfer breakdown, stacked bar chart, VM tier selection matrix, feasibility checks, and cheapest feasible option highlight.
 - **Elasticity Simulator (`/elasticity`)** — Models required vs available instance s under 70% target utilisation and 1-hour boot delay, highlights **Target SLA Breach** and **Hard Overload (>100%)** hours, computes over-provisioning waste % and monthly savings.
