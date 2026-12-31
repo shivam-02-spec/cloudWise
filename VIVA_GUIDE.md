@@ -6,7 +6,7 @@ Short, clear, B.Tech 2nd-year friendly answers for every concept used in CloudWi
  
 ### Cloud Computing Fundamentals
 1. **What are IaaS, PaaS, and SaaS?**
-   - **IaaS** (*Infrastructure as a Service*): Rents virtual machines, storage, and networking (e.g., AWS EC2). You manage OS, patches, runtime, and code. Used in CloudWise when `osControlRequired = true`.
+   - **IaaS** (*Infrastructure as a Service*): Rents virtual machines, storage, and networking (e.g., AWS EC2). You manage OS, patches, runtime, and code. Used in CloudWise when `osControlRequired = true`. 
    - **PaaS** (*Platform as a Service*): Provider manages servers, OS, and scaling; you deploy your code (e.g., Vercel, Heroku). Used when deploying custom apps without OS control.
    - **SaaS** (*Software as a Service*): Ready-to-use software billed per u ser (e.g., Gmail, Google Workspace). Used when consuming an existing application.
 
