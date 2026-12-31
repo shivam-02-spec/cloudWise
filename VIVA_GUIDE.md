@@ -10,7 +10,7 @@ Short, clear, B.Tech 2nd-year friendly answers for every concept used in CloudWi
    - **PaaS** (*Platform as a Service*): Provider manages servers, OS, and scaling; you deploy your code (e.g., Vercel, Heroku). Used when deploying custom apps without OS control.
    - **SaaS** (*Software as a Service*): Ready-to-use software billed per u ser (e.g., Gmail, Google Workspace). Used when consuming an existing application.
 
-2. **What are the 4 cloud deployment models?**  
+2. **What are the 4 cloud deployment models?**   
    - **Public Cloud:** Shared provider-owned infrastructure, pay-as-you-go, zero upfront hardware. 
    - **Private Cloud:** Dedicated to one organisation (e.g., on campus) for  strict residency and control.
    - **Hybrid Cloud:** Sensitive data stays on campus (Private) while bursty traffic overflows to Public Cloud.
