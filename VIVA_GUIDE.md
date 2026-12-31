@@ -16,7 +16,7 @@ Short, clear, B.Tech 2nd-year friendly answers for every concept used in CloudWi
    - **Hybrid Cloud:** Sensitive data stays on campus (Private) while bursty traffic overflows to Public Cloud.
    - **Community Cloud:** Shared by organisations with common compliance goals (e.g., partner colleges) .
 
-3. **Elasticity vs Scalability?** 
+3. **Elasticity vs Scalability?**  
    - **Scalability** is the *capability* to grow capacity to handle more load.
    - **Elasticity** is *automatically* adding AND removing instances as traffic rises and falls (measured in CloudWise across 24 hours).
 
