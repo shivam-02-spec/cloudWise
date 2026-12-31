@@ -3,7 +3,7 @@
 > **ABES Engineering College** · **Fundamental Cloud Computing (25VA302)** · **Cloud Hackathon 2026** · **Problem Statement 2**
 
 --- 
-
+ 
 ## 1. Project Overview
 
 **CloudWise** is a full-stack cloud advisory web application designed to help startups and student teams analyse their application workloads, select the right cloud **service model** (`IaaS`, `PaaS`, `SaaS`) and **deployment model** (`Public`, `Private`, `Hybrid`, `Community`), compare infrastructure costs across five hosting options using the **ABES Cloud Rate Card**, and simulate **24-hour elastic scaling** with a realistic 1-hour scale-up delay.
